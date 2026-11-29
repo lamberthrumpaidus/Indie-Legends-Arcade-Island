@@ -53,3 +53,12 @@ Gunakan `npm run build:three` apabila memerlukan bundel Three.js opsional. Detai
 <div align="center">
   <sub>Dikembangkan oleh <a href="https://github.com/lamberthrumpaidus/lamberthrumpaidus">Lamberth Rumpaidus</a></sub>
 </div>
+
+
+---
+
+## Akses Resmi
+
+- **Website Utama**: [https://lamberthrumpaidus.tech/ilai/](https://lamberthrumpaidus.tech/ilai/)
+- **Portofolio Gateway**: [https://lamberthrumpaidus.tech/](https://lamberthrumpaidus.tech/)
+- **Kredit**: Create by LamberthRumpaidus
